@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="sample.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Survey Form</h1>
+        <form>
+            <label>Name</label>
+            <input type="text" id="name" placeholder="enter your name"required>
+            <label>Email</label>
+            <input type="email" id="email"placeholder="enter your email"required>
+            <label>Age</label>
+            <input type="number" id="age"placeholder="enter your age"required>
+
+             <label for="role">User Role:</label>
+             <select id="role"required>
+              <option value="">select a role</option>
+              <option value="student">student</option>
+              <option value="profesional ">professional</option>
+              <option value="others">Others</option>
+             </select>
+
+             <label>Feedback</label>
+             <textarea id="feedback" name="user_feedback" rows="5"  placeholder="write your feedback..."></textarea>
+
+           
+
+             <p>Would you recommend us?</p>
+             <label><input type="radio" name="recommend" value="yes"> Yes</label>
+             <label><input type="radio" name="recommend" value="No"> No</label>
+
+             <p>Skills (Select all that apply):</p>
+            <label><input type="checkbox" name="Skills" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="Skills" value="CSS"> CSS</label>
+            <label><input type="checkbox" name="Skills" value="JAVASCRIPT"> JAVASCRIPT</label>
+            <label><input type="checkbox" name="Skills" value="PYTHON"> PYTHON</label>
+
+
+            <button type="submit">Submit</button>
+        
+        </form>
+    </div>
+    
+</body>
+</html>

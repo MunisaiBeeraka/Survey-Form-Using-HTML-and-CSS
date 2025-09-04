@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="icon" href="./research.png">
+    <link rel="stylesheet" href="./Style.css">
+    <link href="https://fonts.googleapis.com/css?family=Quicksand|Roboto" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Survey Form</h1>
+        <p id="description">We value your perspective. Please take a moment to provide your feedback.</p>
+    </header>
+
+    <main>
+        <form id="survey-form">
+
+            <!-- Personal Info -->
+            <fieldset class="fieldset">
+                <legend>Personal Information</legend>
+
+                <div class="sub-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" title="Enter your full name" required>
+                </div>
+
+                <div class="sub-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email"
+                        title="Enter your working email address" required>
+                </div>
+
+                <div class="sub-group">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" placeholder="Enter your age" min="1" max="100" title="Enter your age"
+                        required>
+                </div>
+
+                <div class="sub-group">
+                    <label for="role">User Role:</label>
+                    <select id="role" required>
+                        <option disabled selected>Select your role</option>
+                        <option value="student">Student</option>
+                        <option value="developer">Developer</option>
+                        <option value="designer">Designer</option>
+                        <option value="manager">Manager</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Skills -->
+            <fieldset class="fieldset">
+                <legend>Skills</legend>
+                <ul class="options">
+                    <li><label><input type="checkbox" value="html"> HTML</label></li>
+                    <li><label><input type="checkbox" value="css"> CSS</label></li>
+                    <li><label><input type="checkbox" value="javascript"> JavaScript</label></li>
+                    <li><label><input type="checkbox" value="python"> Python</label></li>
+                    <li><label><input type="checkbox" value="java"> Java</label></li>
+                    <li><label><input type="checkbox" value="mongodb"> MongoDB</label></li>
+                </ul>
+            </fieldset>
+
+            <!-- Recommendation -->
+            <fieldset class="fieldset">
+                <legend>Would you recommend us?</legend>
+                <ul class="options">
+                    <li><label><input type="radio" name="recommend" value="yes" required> Yes</label></li>
+                    <li><label><input type="radio" name="recommend" value="maybe"> Maybe</label></li>
+                    <li><label><input type="radio" name="recommend" value="no"> No</label></li>
+                </ul>
+            </fieldset>
+
+            <!-- Feedback -->
+            <fieldset class="fieldset">
+                <legend>Feedback</legend>
+                <textarea rows="4" placeholder="Enter your feedback here..." title="Enter your feedback"
+                    required></textarea>
+            </fieldset>
+
+            <!-- Submit -->
+            <div class="submit-box">
+                <button id="submit" type="submit">Submit</button>
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>

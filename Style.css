@@ -1,0 +1,184 @@
+/* Background */
+body {
+    background-color: #fae2cc;
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body::selection {
+    background-color: #fff701;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    font-family: 'Roboto', sans-serif;
+}
+
+header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #333;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+#description {
+    font-size: 18px;
+    font-weight: bold;
+    color: #444;
+    animation: fadeInDown 1s ease-out;
+}
+
+/* Form Container */
+#survey-form {
+    background: #fff;
+    max-width: 55%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+#survey-form:hover {
+    transform: scale(1.01);
+}
+
+/* Fieldsets */
+.fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+.fieldset legend {
+    font-weight: bold;
+    color: #222;
+    padding: 0 10px;
+    font-size: 25px;
+}
+
+/* Inputs */
+.sub-group {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.sub-group label {
+    width: 40%;
+    text-align: right;
+    padding-right: 10px;
+    font-weight: bold;
+}
+
+.sub-group input {
+    width: 50%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: border 0.2s, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.sub-group select {
+    width: 52%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: border 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.sub-group input:focus,
+.sub-group select:focus {
+    border: 2px solid #FF69B4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.5);
+    outline: none;
+    cursor: text;
+}
+
+/* Options (checkbox, radio) */
+.options {
+    list-style: none;
+    padding: 0;
+}
+
+.options li {
+    margin: 8px 0;
+    transition: transform 0.2s;
+}
+
+.options li:hover {
+    transform: translateX(5px);
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 8px;
+    transition: border 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+textarea:focus {
+    border: 2px solid #FF69B4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.5);
+    outline: none;
+    cursor: text;
+}
+
+/* Submit */
+.submit-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#submit {
+    background: #FF69B4;
+    color: white;
+    font-size: 18px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#submit:hover {
+    background: #FF1493;
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #survey-form {
+        max-width: 79%;
+        padding: 15px;
+    }
+
+    .sub-group label,
+    .sub-group input,
+    .sub-group select {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+}
